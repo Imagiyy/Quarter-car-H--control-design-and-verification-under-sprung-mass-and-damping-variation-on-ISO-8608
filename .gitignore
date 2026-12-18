@@ -9,6 +9,9 @@ slprj/
 *.m~
 *.mat
 
+# Generated plots from make_plots.m in root (curated plots live in figures/)
+/*.png
+
 # OS metadata
 .DS_Store
 Thumbs.db

@@ -1,0 +1,8 @@
+# Text files
+*.m text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files (prevent line-ending conversion)
+*.slx binary
+*.png binary
