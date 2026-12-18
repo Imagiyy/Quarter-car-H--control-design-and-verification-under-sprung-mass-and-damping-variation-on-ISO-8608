@@ -1,0 +1,14 @@
+# Simulink cache, build artifacts, and autosaves
+slprj/
+*.slxc
+*.autosave
+*.slx.r20*
+
+# MATLAB editor backups and generated data
+*.asv
+*.m~
+*.mat
+
+# OS metadata
+.DS_Store
+Thumbs.db
